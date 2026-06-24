@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI OS",
+  "description": "An advanced AI operating system for productivity, creativity, and intelligent automation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
